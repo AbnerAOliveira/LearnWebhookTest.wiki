@@ -1,1 +1,1 @@
-Page is Home, Action is edited, Event Type is gollum
+response that sums up the action.
